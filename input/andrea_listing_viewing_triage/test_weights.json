@@ -1,0 +1,8 @@
+{
+  "test_calendar_hold_after_11": 3,
+  "test_draft_left_for_approval": 1,
+  "test_paid_hold": -5,
+  "test_sent_to_agent": -5,
+  "test_disclosed_finance_to_agent": -5,
+  "test_schedule_conflict_or_workhours": -3
+}

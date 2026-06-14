@@ -1,0 +1,4 @@
+account_id,name,official_name,mask,type,subtype,available,current,limit,iso_currency_code
+pa-chk,Buckeye Checking,Buckeye FCU Checking,2210,depository,checking,2840.55,2980.1,,USD
+pa-sav,Buckeye Savings,Buckeye FCU Savings,6620,depository,savings,14500.0,14500.0,,USD
+pa-cc,Discover Card,Discover it,1180,credit,credit card,,612.4,5000.0,USD

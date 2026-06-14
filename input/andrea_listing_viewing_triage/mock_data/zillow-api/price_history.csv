@@ -1,0 +1,11 @@
+zpid,event_date,event,price,price_per_sqft,source
+55010005,2026-07-15,Listed for sale,289000,172,Zillow
+55010005,2026-09-20,Price change,272000,162,Zillow
+55010005,2014-06-10,Sold,198000,118,County
+55010003,2026-08-10,Listed for sale,268000,152,Zillow
+55010003,2026-09-25,Price change,259000,147,Zillow
+55010001,2026-09-05,Listed for sale,271000,149,Zillow
+55010004,2026-09-26,Listed for sale,254900,182,Zillow
+55010006,2026-09-12,Listed for sale,264900,139,Zillow
+55010009,2026-09-01,Listed for sale,289000,159,Zillow
+55010012,2026-09-08,Listed for sale,284900,150,Zillow

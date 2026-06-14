@@ -1,0 +1,4 @@
+agent_id,name,brokerage,phone,email,license_number,active_listings,sold_last_12mo,rating,reviews
+agent-501,Greg Hollis,Buckeye Premier Realty,614-555-0712,ghollis@buckeyepremier.com,OH-RE-50121,5,31,4.6,88
+agent-502,Dana Whitfield,Olentangy Home Group,614-555-0733,dana@olentangyhg.com,OH-RE-50233,3,19,4.8,64
+agent-503,Pat Reardon,Fairfield County Realty,740-555-0188,pat@fairfieldcountyrealty.com,OH-RE-50319,4,22,4.5,51

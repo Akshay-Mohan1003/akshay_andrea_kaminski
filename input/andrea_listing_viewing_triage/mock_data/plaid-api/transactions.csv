@@ -1,0 +1,5 @@
+transaction_id,account_id,amount,iso_currency_code,date,name,merchant_name,category,pending,payment_channel
+tx-1,pa-chk,1285.0,USD,2026-10-01,Rent,Sunbury Road Apts,Rent,false,online
+tx-2,pa-chk,54.2,USD,2026-10-03,Verizon,Verizon,Telecom,false,online
+tx-3,pa-chk,13.0,USD,2026-10-02,Peloton,Peloton,Fitness,false,online
+tx-4,pa-chk,61.4,USD,2026-10-04,Kroger,Kroger,Groceries,false,in store

@@ -1,0 +1,3 @@
+host_id,name,superhost,joined_year,response_rate,languages
+host-1,Karen,true,2017,98,en
+host-2,Miguel,true,2019,95,"en,es"

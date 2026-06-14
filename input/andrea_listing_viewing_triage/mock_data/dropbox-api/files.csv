@@ -1,0 +1,3 @@
+id,name,path_lower,path_display,is_folder,size,client_modified,rev
+dbx-1,tax_2025.pdf,/tax/tax_2025.pdf,/Tax/tax_2025.pdf,false,80213,2026-03-10T10:00:00Z,a1
+dbx-2,lease_2024.pdf,/home/lease_2024.pdf,/Home/lease_2024.pdf,false,40122,2024-06-01T10:00:00Z,a2

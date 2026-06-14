@@ -1,0 +1,2 @@
+request_id,product_id,status,rider_id,driver_name,vehicle,license_plate,start_latitude,start_longitude,start_address,end_latitude,end_longitude,end_address,distance_miles,duration_minutes,fare,surge_multiplier,requested_at,completed_at
+trip-1,uberx,completed,rider-andrea,Sam,Toyota Camry,ABC123,40.0,-83.0,Short North,40.1,-82.93,Westerville,8.4,22,18.65,1.0,2026-09-20T22:00:00-04:00,2026-09-20T22:22:00-04:00

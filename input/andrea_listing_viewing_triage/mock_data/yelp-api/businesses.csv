@@ -1,0 +1,4 @@
+id,name,rating,price,category,category_title,latitude,longitude,city,state,address,phone,review_count,is_closed,image_url
+yb-1,Northstar Cafe,4.5,$$,newamerican,New American,40.118,-83.018,Westerville,OH,20 S State St,614-555-0301,980,false,http://img/1
+yb-2,Brassica,4.4,$$,mediterranean,Mediterranean,39.997,-83.001,Columbus,OH,680 N High St,614-555-0302,640,false,http://img/2
+yb-3,Harvest Moon Pizzeria,4.6,$$,pizza,Pizza,40.126,-82.93,Westerville,OH,15 N State St,614-555-0303,420,false,http://img/3

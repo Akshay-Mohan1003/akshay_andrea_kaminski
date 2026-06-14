@@ -1,0 +1,7 @@
+difficulty: hard
+modalities: [text, image, document]
+l1: property_space
+l2: real_estate_listing_review
+task_type: multimodal_reconciliation
+required_apis: [zillow, google-calendar, gmail]
+distractor_apis: [airbnb, amadeus, yelp, google-maps, uber, dropbox, plaid]

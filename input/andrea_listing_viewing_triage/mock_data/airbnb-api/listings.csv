@@ -1,0 +1,4 @@
+listing_id,title,city,country,room_type,price_per_night,cleaning_fee,beds,baths,max_guests,rating,review_count,host_id,instant_book
+abb-01,Cozy cabin near Hocking Hills,Logan,US,Entire home,128,45,1,1,2,4.92,210,host-1,true
+abb-02,Downtown loft,Asheville,US,Entire home,174,60,1,1,2,4.81,140,host-2,false
+abb-03,Quiet studio with kitchen,Asheville,US,Entire home,142,40,1,1,2,4.88,96,host-2,true

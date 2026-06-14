@@ -1,0 +1,3 @@
+place_id,name,formatted_address,lat,lng,rating,user_ratings_total,types,business_status,price_level
+pl-1,Kroger,"123 Cleveland Ave, Westerville, OH",40.12,-82.93,4.2,1500,grocery,OPERATIONAL,2
+pl-2,Alum Creek Trail,"Westerville, OH",40.11,-82.9,4.8,900,park,OPERATIONAL,0

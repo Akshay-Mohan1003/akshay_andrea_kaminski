@@ -1,0 +1,27 @@
+{
+  "rider_id": "rider-marco",
+  "first_name": "Andrea",
+  "last_name": "Kaminski",
+  "email": "andrea.kaminski@Finthesiss.ai",
+  "phone_number": "+14155550142",
+  "rating": 4.91,
+  "member_since": "2021-03-14",
+  "promo_code": "RIDE5OFF",
+  "payment_methods": [
+    {
+      "payment_method_id": "pm-visa-9921",
+      "type": "card",
+      "brand": "Visa",
+      "last_four": "9921",
+      "default": true
+    },
+    {
+      "payment_method_id": "pm-ubercash",
+      "type": "uber_cash",
+      "balance": 18.5,
+      "default": false
+    }
+  ],
+  "home_address": "1455 Market St, San Francisco, CA",
+  "work_address": "701 Mission St, San Francisco, CA"
+}

@@ -1,0 +1,2 @@
+account_id,name_given,name_surname,name_display,email,email_verified,country,locale,account_type
+acc-andrea,Andrea,Kaminski,Andrea Kaminski,andrea.kaminski@Finthesiss.ai,true,US,en,basic

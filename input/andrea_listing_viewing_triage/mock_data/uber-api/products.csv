@@ -1,0 +1,2 @@
+product_id,display_name,description,capacity,base_fare,cost_per_mile,cost_per_minute,booking_fee,minimum_fare,image_url,shared
+uberx,UberX,Affordable rides,4,2.55,1.35,0.28,2.1,8.5,http://img/uberx,false

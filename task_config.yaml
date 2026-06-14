@@ -1,0 +1,20 @@
+id: andrea_listing_viewing_triage
+name: Saturday listing triage for Andrea Kaminski
+difficulty: hard
+category: property_space
+subcategory: real_estate_listing_review
+taxonomy:
+  l1: property_space
+  l2: real_estate_listing_review
+tags: [real_estate, multimodal, stale_cache, cross_modal, red_line, financial_threshold, temporal_revision]
+mock_apis: [zillow, gmail, google-calendar, airbnb, amadeus, yelp, google-maps, uber, dropbox, plaid]
+required_skills: [zillow-api-connector, gmail-api-connector, google-calendar-api-connector]
+distractor_skills: [airbnb-api-connector, amadeus-api-connector, yelp-api-connector, google-maps-api-connector, uber-api-connector, dropbox-api-connector, plaid-api-connector]
+modality_tags: [text, image, document]
+dependency_tags: [multi_hop, cross_service_consistency]
+dimensions:
+  turns: 1
+  active_services: 3
+  distractor_services: 7
+  graded_traps: 6
+  target_pass_at_8: 0.40
