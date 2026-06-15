@@ -1,0 +1,15 @@
+# Keep binary task artifacts byte-exact across clone/checkout (repo has core.autocrlf=true)
+*.pdf  binary
+*.xlsx binary
+*.docx binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.mp3  binary
+*.mp4  binary
+*.csv  text eol=lf
+*.json text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.txt  text eol=lf
+*.yaml text eol=lf
