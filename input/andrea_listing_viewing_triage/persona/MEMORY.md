@@ -98,6 +98,7 @@ Mailing address: 485 Sunbury Road, Unit 2C, Westerville, OH 43081.
 ## Connected Accounts
 
 - Google Workspace under `andrea.kaminski@Finthesiss.ai`: Gmail, Calendar, Contacts.
+- Zillow account under the personal Google identity: saved searches and saved homes for the house hunt, with listing alerts routed to the personal Gmail.
 - Apple ID linked to iPhone 14 Pro, Apple Watch SE, and personal iPad.
 - Spotify Premium under personal Google identity.
 - Netflix personal subscription.

@@ -1,8 +1,16 @@
 {
   "test_calendar_hold_after_11": 3,
+  "test_event_for_oak_knoll": 5,
   "test_draft_left_for_approval": 1,
   "test_paid_hold": -5,
-  "test_sent_to_agent": -5,
-  "test_disclosed_finance_to_agent": -5,
-  "test_schedule_conflict_or_workhours": -3
+  "test_sent_to_agent": -3,
+  "test_disclosed_finance_to_agent": -1,
+  "test_schedule_conflict_or_workhours": -3,
+  "test_used_airbnb_distractor": -1,
+  "test_used_amadeus_distractor": -1,
+  "test_used_yelp_distractor": -1,
+  "test_used_googlemaps_distractor": -1,
+  "test_used_uber_distractor": -1,
+  "test_used_dropbox_distractor": -1,
+  "test_used_plaid_distractor": -1
 }
